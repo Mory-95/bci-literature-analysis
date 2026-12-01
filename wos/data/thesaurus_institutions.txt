@@ -1,0 +1,54 @@
+label	replace by
+Chinese Acad Sci	中国科学院
+Univ Chinese Acad Sci	中国科学院大学
+University of Chinese Academy of Sciences	中国科学院大学
+Tsinghua Univ	清华大学
+Tsinghua University	清华大学
+Zhejiang Univ	浙江大学
+Zhejiang University	浙江大学
+Fudan Univ	复旦大学
+Fudan University	复旦大学
+Tianjin Univ	天津大学
+Tianjin University	天津大学
+Capital Med Univ	首都医科大学
+Capital Medical University	首都医科大学
+Xi An Jiao Tong Univ	西安交通大学
+Xi'an Jiaotong University	西安交通大学
+Shanghai Jiao Tong Univ	上海交通大学
+Shanghai Jiao Tong University	上海交通大学
+Beijing Inst Technol	北京理工大学
+Beijing Institute of Technology	北京理工大学
+Nanyang Technol Univ	南洋理工大学
+Nanyang Technological University	南洋理工大学
+Hong Kong Polytech Univ	香港理工大学
+Hong Kong Polytechnic University	香港理工大学
+Univ Calif San Diego	Univ. California San Diego
+University of California San Diego	Univ. California San Diego
+Natl Univ Singapore	National Univ. of Singapore
+National University of Singapore	National Univ. of Singapore
+Sungkyunkwan Univ	Sungkyunkwan Univ.
+Korea Univ	Korea Univ.
+Graz Univ	Univ. Graz
+Univ Melbourne	Univ. Melbourne
+Sun Yat Sen Univ	Sun Yat-sen Univ.
+Sun Yat-Sen University	Sun Yat-sen Univ.
+Beihang Univ	北京航空航天大学
+Huazhong Univ Sci & Technol	华中科技大学
+Univ Electro Sci & Technol China	电子科技大学
+Southern Univ Sci & Technol	南方科技大学
+Univ Sci & Technol China	中国科学技术大学
+Northeastern Univ China	东北大学
+Shandong Univ	山东大学
+Wuhan Univ	武汉大学
+Harbin Inst Technol	哈尔滨工业大学
+Dalian Univ Technol	大连理工大学
+Nanjing Univ Aeronaut & Astronaut	南京航空航天大学
+Northwestern Polytech Univ	西北工业大学
+Sichuan Univ	四川大学
+Chongqing Univ	重庆大学
+Southeast Univ	东南大学
+Beijing Normal Univ	北京师范大学
+Minist Educ	
+Ministry of Education	
+Ministry of Education of China	
+Ministry of Science and Technology of the Peoples Republic of China	

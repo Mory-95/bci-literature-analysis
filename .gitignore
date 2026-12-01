@@ -1,0 +1,23 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.swp
+~$*
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+venv/
+env/
+
+# Local-only drafts and backups
+*.docx
+*.doc
+*.pdf
+*.tmp
+.bak/
+draft*/
