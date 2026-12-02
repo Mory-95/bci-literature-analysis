@@ -6,8 +6,9 @@ figures produced for the manuscript *"Global research landscape and frontier tre
 brain-computer interface: a bibliometric and knowledge graph analysis (2022–2026)"*.
 
 The dataset is provided to support reproducibility and to allow editors and reviewers to verify 
-every statistic reported in the manuscript. All figures in `figures/` are exported at 620 dpi 
-directly from the submitted manuscript.
+every statistic reported in the manuscript. Figures 1–6, 8 and 9 in `figures/` are exported at 
+620 dpi directly from the submitted manuscript; Fig. 7 is the original CiteSpace export (see 
+the note below).
 
 ## Directory Structure
 
@@ -76,8 +77,17 @@ directly from the submitted manuscript.
 | `fig04_country_network.png` | Fig. 4 — Country/region collaboration network. |
 | `fig05a_institution_network.png`, `fig05b_author_network.png` | Fig. 5(a)(b) — Institutional and author collaboration networks. |
 | `fig06_keyword_cooccurrence.png` | Fig. 6 — Keyword co-occurrence network. |
-| `fig07_keyword_burst.png` | Fig. 7 — Top 25 keywords with the strongest citation bursts. |
-| `fig08_cocitation_network.png` | Fig. 8 — Literature co-citation network. |
+| `fig07_keyword_timeline.png` | Fig. 7 — Keyword clustering timeline (CiteSpace, 2022–2026). |
+| `fig08_keyword_burst.png` | Fig. 8 — Top 25 keywords with the strongest citation bursts. |
+| `fig09_cocitation_network.png` | Fig. 9 — Literature co-citation network. |
+
+> **Note on Fig. 7.** The keyword clustering timeline was generated with CiteSpace 6.8.R2 from 
+> the 1013 records dated 2022–2026, using g-index selection (k = 20), LLR cluster labels and a 
+> one-year slice. The network contains 300 nodes and 1636 links (density 0.0365) with 
+> modularity Q = 0.3998 and weighted mean silhouette S = 0.6911. The nine clusters span clinical 
+> rehabilitation, motor imagery, fNIRS, learning and MRCP across the window, with network 
+> meta-analysis and domain generalization appearing in later years. The file provided here is the 
+> original unmodified export; all other figures are 620-dpi exports from the manuscript.
 
 ## Reproducibility Notes
 
